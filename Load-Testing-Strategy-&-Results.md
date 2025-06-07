@@ -39,7 +39,6 @@ BUSINESS METRICS:
 - **Checkout Success Rate (120.93%)**: This is >100% because each user can add multiple items to their checkout (up to 10 items per user). One successful user session can result in multiple checkout operations, hence the ratio exceeds 100%.
 - **Purchase Success Rate (60.61%)**: This represents realistic user behavior where not all users who add items to checkout actually complete the purchase. This 60% conversion rate is typical for flash sales where users may:
   - Add items to checkout but abandon before purchase
-  - Experience payment issues
   - Change their mind during the purchase process
   - Hit the 10,000 total item limit when attempting to purchase
 
