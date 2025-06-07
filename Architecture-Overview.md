@@ -18,7 +18,7 @@ The flash sale microservice follows **Domain-Driven Design (DDD)** principles wi
 │           (Pure Business Logic)         │
 ├─────────────────────────────────────────┤
 │             Infrastructure              │
-│        (PostgreSQL, Redis, HTTP)       │
+│        (PostgreSQL, Redis, HTTP)        │
 └─────────────────────────────────────────┘
 ```
 
