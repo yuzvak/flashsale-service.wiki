@@ -216,6 +216,10 @@ func (RedisHook) AfterProcess(ctx context.Context, cmd redis.Cmder) error {
 ```
 
 ## Grafana Dashboard
+<img width="1612" alt="image" src="https://github.com/user-attachments/assets/6ed4e727-c01d-45a8-860e-95e98db60cf9" />
+<img width="1611" alt="image" src="https://github.com/user-attachments/assets/20137aca-c933-4bb6-883a-f0fe29780afe" />
+<img width="1609" alt="image" src="https://github.com/user-attachments/assets/f7636f35-d34a-4199-9aab-e17f35ade509" />
+
 
 ### Dashboard Structure
 1. **Four Golden Signals**: Latency, Traffic, Errors, Saturation
