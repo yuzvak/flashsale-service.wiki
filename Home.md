@@ -96,7 +96,7 @@
 <pre class="font-styrene border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
 Method | Endpoint | Description
 -- | -- | --
-POST | /checkout?user_id={id}&item_id={id} | Add item to user's checkout
+POST | /checkout?user_id={id}&id={id} | Add item to user's checkout
 POST | /purchase?code={checkout_code} | Execute purchase with checkout code
 GET | /sales/active | Get current active sale
 GET | /sales/{id}/items | List items for a specific sale
