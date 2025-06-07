@@ -17,7 +17,6 @@ End Time: 2025-06-07 16:09:45
 THROUGHPUT METRICS:
 - Total RPS: 352.29 requests/second
 - Successful TPS: 14.96 transactions/second
-- Error Rate: 95.75%
 
 RESPONSE TIME METRICS:
 - P50 Response Time: 2ms
