@@ -228,7 +228,7 @@ locked, err := uc.cache.DistributedLock(ctx, lockKey, uc.lockTimeout)
 #### Flow Design
 ```go
 // Phase 1: Add items to checkout (no inventory reservation)
-POST /checkout?user_id=user123&item_id=item456
+POST /checkout?user_id=user123&id=item456
 {
   "code": "CHK-S-abc123-xyz789",
   "items_count": 3,
@@ -437,7 +437,7 @@ stmt, err := tx.PrepareContext(ctx, `
 func (h *CheckoutHandler) HandleCheckout() http.HandlerFunc {
     return func(w http.ResponseWriter, r *http.Request) {
         userID := r.URL.Query().Get("user_id")
-        itemID := r.URL.Query().Get("item_id")
+        itemID := r.URL.Query().Get("id")
         
         errors := make(map[string]string)
         if userID == "" {
